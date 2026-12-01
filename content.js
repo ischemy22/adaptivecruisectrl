@@ -133,6 +133,46 @@ window.ACC_CONTENT = {
 
   stories: [
     {
+      slug: "neurologist-self-driving-cars-assistive-device",
+      title: "A neurologist says self-driving cars are the assistive device nobody markets",
+      date: "2026-12-01",
+      status: "published",
+      stickers: ["robot-chauffeurs", "nerd-corner"],
+      photo: {
+        src: "photos/tesla-cybercab-street.jpg",
+        alt: "A gold two-seat Tesla Cybercab parked at a curb in front of a brick building, with both upward-opening doors raised",
+        caption: "Tesla Cybercab.",
+        credit: "Courtesy of Tesla, Inc.", via: "Tesla media gallery", viaUrl: "https://www.tesla.com/",
+      },
+      gallery: [
+        {
+          src: "photos/tesla-cybercab-interior.jpg",
+          alt: "The two-seat bench cabin of the Tesla Cybercab seen through the open door",
+          caption: "Tesla Cybercab.",
+          credit: "Courtesy of Tesla, Inc.", via: "Tesla media gallery", viaUrl: "https://www.tesla.com/",
+        },
+      ],
+      reported: {
+        outlet: "KevinMD",
+        title: "Self-driving cars are the assistive device nobody markets",
+        url: "https://kevinmd.com/2026/11/self-driving-cars-are-the-assistive-device-nobody-markets.html",
+        date: "2026-11-02",
+      },
+      bluf: ["**What happened:** On November 2, KevinMD ran an essay by neurologist Osama Jamil arguing that self-driving cars are assistive technology that nobody is selling as assistive technology.[^kv]", "**His case:** Losing the ability to drive can end independent life, especially in rural areas. Missed follow-up appointments lead to worse outcomes, so he calls transportation a clinical issue.[^kv]", "**The pitch:** He calls it \"the most significant assistive technology I have seen in my career\" and says \"it is not being sold as one.\"[^kv]", "**The catch:** The essay ends on \"Which is where things get complicated.\"[^kv]"],
+      summary: "A neurologist says self-driving cars are the assistive device nobody markets. I read his book too, and three excerpts from it are in my take.",
+      body: ["Osama Jamil, MD, is a neurologist. KevinMD published his essay on November 2, 2026, credited as an excerpt from his book.[^kv]", {"h": "What he argues"}, "Dr. Jamil starts with stroke survivors going back to driving, and with how much driving asks of the brain and body: perception, thinking and movement all at once. He lists other conditions that can end driving, including ALS, Parkinson's, epilepsy, MS, neuropathy, macular degeneration and age-related decline. Losing the car, he writes, can end independent life, especially in rural areas. He adds that missed follow-up appointments lead to worse outcomes, which is why he treats transportation as a clinical issue.[^kv]", {"h": "The best assistive device nobody is marketing"}, "Under that heading he calls self-driving cars \"the most significant assistive technology I have seen in my career,\" and says \"it is not being sold as one.\" He compares the aids that exist today on cost, access and convenience. Hand controls, for example, cost thousands and need a working upper body. Then he describes the Cybercab as \"a car that has been redesigned around the assumption that the occupant is not going to do anything,\" and says that isn't because the designers were thinking about stroke patients. The essay also links a video of a blind man using the technology.[^kv]", {"h": "Where it stops"}, "The essay ends on \"Which is where things get complicated.\" It doesn't go further than that.[^kv]"],
+      take: ["I hope you all had a good and restful Thanksgiving. I bought Dr. Jamil's book and read it. The essay above is an excerpt from it, but a few other parts stuck with me, particularly these. I feel very seen, and I'm glad others see it, especially someone with experience who is a medical professional. I've always thought Tesla and other companies looking to make their mark in the space could market HEAVILY to that disabled/adaptive audience, but I realize it's not the sexiest pitch. I'm sure there are liability implications, but the opportunity is there, it's needed, and it's an underserved niche if they wanted it.", {"quote": "Getting into a normal car requires a small, precise piece of choreography: duck, twist, lower, swing the legs. It’s nothing when you’re forty. It’s a project when you’re eighty, or when one side of your body doesn’t do what you tell it. A door that opens up and out and lets you sit down without folding yourself is the kind of thing that only matters if you’ve helped someone into a car who couldn’t do it alone. I have, many times.", "by": "Dr. Osama Jamil, Nobody's Driving"}, "Easy entry is the first thing I notice in a car. With right-sided weakness, how a car lets me in and out is part of whether it works for me, which is why it's a column in my Feature Check. Dr. Jamil has helped people into cars they couldn't get into alone, and you can tell.", {"quote": "The numbers vary by study, but somewhere between a third and two-thirds of stroke survivors are back behind the wheel within a year. Driving is one of the most demanding things an ordinary brain does: it requires cognition, perception, emotional control, and motor control, all at once, and a stroke can take a piece out of any of them. So a good many of the people who resume driving are doing it with deficits they can’t perceive: a slice of visual field that’s simply gone, a reaction time that’s slowed by a few hundred milliseconds that they’d swear is normal.", "by": "Dr. Osama Jamil, Nobody's Driving"}, "The part that gets me is the deficits you can't perceive. A missing slice of visual field or a reaction time a few hundred milliseconds slow is the kind of thing you can't catch from the driver's seat. Cameras and sensors can, and the alerts a car gives you, on screen or by sound, can tell you.", {"quote": "Ask any neurologist who runs a follow-up clinic how many appointments are missed each year because the patient couldn’t get there. It is not a small number. Missed follow-ups turn into missed medication adjustments, which turn into second strokes, which turn into nursing homes. Transportation is not a soft variable in stroke care. It’s a hard one. It shows up in outcomes.", "by": "Dr. Osama Jamil, Nobody's Driving"}, "This is the one that made it click for me. Transportation shows up in outcomes, and a car that does the driving, whether that's assisted or fully self-driving, is one way to make sure someone gets there.", "How did we get here? Cars got built for a body that can duck, twist and swing its legs in without thinking, and for a driver who can watch, listen and react the whole time. Everyone else got add-ons, and the essay points out hand controls cost thousands and need a working upper body.[^kv] What should we do? Measure getting in. Door opening angle, sill height and seat height are numbers a car maker already has, so put them on the spec sheet next to range. And ask robotaxi companies who helps you in when nobody is driving. A door that opens up and out is a start, but I still want to know the answer."],
+      sources: [
+        {
+          "id": "kv",
+          "title": "Self-driving cars are the assistive device nobody markets",
+          "publisher": "KevinMD, Osama Jamil, MD",
+          "date": "2026-11-02",
+          "url": "https://kevinmd.com/2026/11/self-driving-cars-are-the-assistive-device-nobody-markets.html"
+        }
+      ],
+    },
+    {
       slug: "honda-acura-power-steering-recall",
       title: "Honda and Acura recall 635,808 vehicles because power steering assist can shut off",
       date: "2026-11-16",
